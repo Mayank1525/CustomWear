@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CustomWear – Print Your Story</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- LOADER -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <span class="loader-logo">CW</span>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- CURSOR -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- NAV -->
+  <nav class="navbar" id="navbar">
+    <a class="nav-logo" href="#">Custom<span>Wear</span></a>
+    <ul class="nav-links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#products">Products</a></li>
+      <li><a href="#customizer">Customize</a></li>
+      <li><a href="#how">How It Works</a></li>
+      <li><a href="#testimonials">Reviews</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="#customizer" class="nav-cta">Start Designing</a>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#hero" onclick="closeMobileMenu()">Home</a></li>
+      <li><a href="#products" onclick="closeMobileMenu()">Products</a></li>
+      <li><a href="#customizer" onclick="closeMobileMenu()">Customize</a></li>
+      <li><a href="#how" onclick="closeMobileMenu()">How It Works</a></li>
+      <li><a href="#testimonials" onclick="closeMobileMenu()">Reviews</a></li>
+      <li><a href="#contact" onclick="closeMobileMenu()">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-text">WEAR YOUR VIBE</div>
+    <div class="hero-content">
+      <div class="hero-badge">🇮🇳 Made in India · Premium Quality</div>
+      <h1 class="hero-title">
+        Print Your<br/>
+        <span class="hero-highlight">Story</span> on<br/>
+        Every Thread
+      </h1>
+      <p class="hero-sub">Custom T-shirts designed by you, crafted by us. Premium printing, fast delivery across India. Starting ₹299 only.</p>
+      <div class="hero-actions">
+        <a href="#customizer" class="btn-primary">Design Now — It's Free</a>
+        <a href="#products" class="btn-ghost">Browse Collection</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><strong>5000+</strong><span>Happy Customers</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><strong>₹299</strong><span>Starting Price</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><strong>3–5 Days</strong><span>Pan India Delivery</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="tshirt-showcase">
+        <div class="tshirt-card active" data-color="#FFFFFF">
+          <div class="tshirt-svg-wrap">
+            <svg class="tshirt-svg" viewBox="0 0 300 340" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path class="tshirt-body" d="M60 30 L10 90 L60 110 L55 310 L245 310 L240 110 L290 90 L240 30 Q220 10 180 18 Q165 50 150 50 Q135 50 120 18 Q80 10 60 30Z" fill="#ffffff" stroke="#e0e0e0" stroke-width="2"/>
+              <text class="tshirt-text" x="150" y="185" text-anchor="middle" font-family="Syne" font-size="22" font-weight="800" fill="#FF3D4A">CUSTOM<tspan x="150" dy="28">WEAR</tspan></text>
+            </svg>
+          </div>
+          <p>Classic White</p>
+        </div>
+      </div>
+      <div class="color-dots" id="heroColorDots">
+        <button class="cdot active" style="background:#FFFFFF; border:2px solid #ccc" data-color="#FFFFFF" data-stroke="#e0e0e0" data-text="#FF3D4A"></button>
+        <button class="cdot" style="background:#1a1a2e" data-color="#1a1a2e" data-stroke="#333" data-text="#f0c040"></button>
+        <button class="cdot" style="background:#FF3D4A" data-color="#FF3D4A" data-stroke="#cc2233" data-text="#FFFFFF"></button>
+        <button class="cdot" style="background:#2d6a4f" data-color="#2d6a4f" data-stroke="#1b4332" data-text="#d8f3dc"></button>
+        <button class="cdot" style="background:#3a86ff" data-color="#3a86ff" data-stroke="#2667cc" data-text="#ffffff"></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee-strip">
+    <div class="marquee-track">
+      <span>Premium Cotton</span><span class="dot">✦</span>
+      <span>Oversized Fits</span><span class="dot">✦</span>
+      <span>Custom Printing</span><span class="dot">✦</span>
+      <span>Pan India Delivery</span><span class="dot">✦</span>
+      <span>GST Invoice</span><span class="dot">✦</span>
+      <span>Bulk Orders Welcome</span><span class="dot">✦</span>
+      <span>College Fests</span><span class="dot">✦</span>
+      <span>Corporate Gifting</span><span class="dot">✦</span>
+      <span>Premium Cotton</span><span class="dot">✦</span>
+      <span>Oversized Fits</span><span class="dot">✦</span>
+      <span>Custom Printing</span><span class="dot">✦</span>
+      <span>Pan India Delivery</span><span class="dot">✦</span>
+      <span>GST Invoice</span><span class="dot">✦</span>
+      <span>Bulk Orders Welcome</span><span class="dot">✦</span>
+    </div>
+  </div>
+
+  <!-- PRODUCTS -->
+  <section class="products" id="products">
+    <div class="section-tag">Our Collection</div>
+    <h2 class="section-title">Trending <span>Styles</span></h2>
+    <p class="section-sub">Handpicked designs loved by thousands of Indians. All customizable.</p>
+
+    <div class="products-grid">
+
+      <div class="product-card" data-aos>
+        <div class="product-img">
+          <svg viewBox="0 0 260 280" xmlns="http://www.w3.org/2000/svg">
+            <path d="M50 25 L8 78 L52 95 L48 258 L212 258 L208 95 L252 78 L210 25 Q192 8 158 15 Q145 42 130 42 Q115 42 102 15 Q68 8 50 25Z" fill="#1a1a2e" stroke="#333" stroke-width="1.5"/>
+            <text x="130" y="145" text-anchor="middle" font-family="Syne" font-size="14" font-weight="800" fill="#f0c040">STREET</text>
+            <text x="130" y="165" text-anchor="middle" font-family="Syne" font-size="14" font-weight="800" fill="#f0c040">CULTURE</text>
+            <circle cx="130" cy="118" r="16" fill="none" stroke="#f0c040" stroke-width="1.5"/>
+            <text x="130" y="123" text-anchor="middle" font-family="Syne" font-size="10" fill="#f0c040">★</text>
+          </svg>
+          <div class="product-badge">Bestseller</div>
+        </div>
+        <div class="product-info">
+          <h3>Street Culture Tee</h3>
+          <p>Unisex Oversized · 240 GSM Cotton</p>
+          <div class="product-footer">
+            <span class="price">₹499</span>
+            <button class="btn-enquire" onclick="openEnquire('Street Culture Tee')">Enquire</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-aos>
+        <div class="product-img">
+          <svg viewBox="0 0 260 280" xmlns="http://www.w3.org/2000/svg">
+            <path d="M50 25 L8 78 L52 95 L48 258 L212 258 L208 95 L252 78 L210 25 Q192 8 158 15 Q145 42 130 42 Q115 42 102 15 Q68 8 50 25Z" fill="#FF3D4A" stroke="#cc2233" stroke-width="1.5"/>
+            <text x="130" y="140" text-anchor="middle" font-family="Syne" font-size="28" font-weight="800" fill="#fff">BOLD</text>
+            <line x1="80" y1="152" x2="180" y2="152" stroke="white" stroke-width="2"/>
+            <text x="130" y="168" text-anchor="middle" font-family="DM Sans" font-size="10" fill="#fff" letter-spacing="4">STATEMENT</text>
+          </svg>
+          <div class="product-badge new">New</div>
+        </div>
+        <div class="product-info">
+          <h3>Bold Statement Tee</h3>
+          <p>Regular Fit · 180 GSM Premium</p>
+          <div class="product-footer">
+            <span class="price">₹399</span>
+            <button class="btn-enquire" onclick="openEnquire('Bold Statement Tee')">Enquire</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-aos>
+        <div class="product-img">
+          <svg viewBox="0 0 260 280" xmlns="http://www.w3.org/2000/svg">
+            <path d="M50 25 L8 78 L52 95 L48 258 L212 258 L208 95 L252 78 L210 25 Q192 8 158 15 Q145 42 130 42 Q115 42 102 15 Q68 8 50 25Z" fill="#2d6a4f" stroke="#1b4332" stroke-width="1.5"/>
+            <circle cx="130" cy="145" r="38" fill="none" stroke="#d8f3dc" stroke-width="2" stroke-dasharray="6,4"/>
+            <text x="130" y="139" text-anchor="middle" font-family="Syne" font-size="11" font-weight="700" fill="#d8f3dc">NATURE</text>
+            <text x="130" y="154" text-anchor="middle" font-family="Syne" font-size="11" font-weight="700" fill="#d8f3dc">LOVER</text>
+          </svg>
+        </div>
+        <div class="product-info">
+          <h3>Nature Lover Tee</h3>
+          <p>Slim Fit · Organic Cotton</p>
+          <div class="product-footer">
+            <span class="price">₹449</span>
+            <button class="btn-enquire" onclick="openEnquire('Nature Lover Tee')">Enquire</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-aos>
+        <div class="product-img">
+          <svg viewBox="0 0 260 280" xmlns="http://www.w3.org/2000/svg">
+            <path d="M50 25 L8 78 L52 95 L48 258 L212 258 L208 95 L252 78 L210 25 Q192 8 158 15 Q145 42 130 42 Q115 42 102 15 Q68 8 50 25Z" fill="#f8f3e6" stroke="#d4c89a" stroke-width="1.5"/>
+            <text x="130" y="130" text-anchor="middle" font-family="Syne" font-size="9" letter-spacing="5" fill="#8b7355">VINTAGE</text>
+            <text x="130" y="155" text-anchor="middle" font-family="Syne" font-size="20" font-weight="800" fill="#8b7355">1947</text>
+            <text x="130" y="172" text-anchor="middle" font-family="Syne" font-size="9" letter-spacing="3" fill="#8b7355">INDIA EDITION</text>
+            <rect x="90" y="175" width="80" height="1" fill="#8b7355"/>
+          </svg>
+          <div class="product-badge" style="background:#8b7355">Patriotic</div>
+        </div>
+        <div class="product-info">
+          <h3>Vintage India Tee</h3>
+          <p>Unisex · Washed Cotton</p>
+          <div class="product-footer">
+            <span class="price">₹549</span>
+            <button class="btn-enquire" onclick="openEnquire('Vintage India Tee')">Enquire</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-aos>
+        <div class="product-img">
+          <svg viewBox="0 0 260 280" xmlns="http://www.w3.org/2000/svg">
+            <path d="M50 25 L8 78 L52 95 L48 258 L212 258 L208 95 L252 78 L210 25 Q192 8 158 15 Q145 42 130 42 Q115 42 102 15 Q68 8 50 25Z" fill="#0d0d0d" stroke="#333" stroke-width="1.5"/>
+            <text x="130" y="148" text-anchor="middle" font-family="Syne" font-size="15" font-weight="800" fill="#fff" letter-spacing="2">MINIMAL</text>
+            <line x1="100" y1="155" x2="160" y2="155" stroke="#555" stroke-width="1"/>
+          </svg>
+          <div class="product-badge new">Trending</div>
+        </div>
+        <div class="product-info">
+          <h3>All-Black Minimal Tee</h3>
+          <p>Oversized · 220 GSM</p>
+          <div class="product-footer">
+            <span class="price">₹599</span>
+            <button class="btn-enquire" onclick="openEnquire('All-Black Minimal Tee')">Enquire</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-aos>
+        <div class="product-img">
+          <svg viewBox="0 0 260 280" xmlns="http://www.w3.org/2000/svg">
+            <path d="M50 25 L8 78 L52 95 L48 258 L212 258 L208 95 L252 78 L210 25 Q192 8 158 15 Q145 42 130 42 Q115 42 102 15 Q68 8 50 25Z" fill="#3a86ff" stroke="#2667cc" stroke-width="1.5"/>
+            <text x="130" y="135" text-anchor="middle" font-family="Syne" font-size="12" font-weight="700" fill="#fff">YOUR</text>
+            <text x="130" y="155" text-anchor="middle" font-family="Syne" font-size="12" font-weight="700" fill="#fff">NAME</text>
+            <text x="130" y="175" text-anchor="middle" font-family="Syne" font-size="12" font-weight="700" fill="#fff">HERE</text>
+            <rect x="95" y="182" width="70" height="2" rx="1" fill="rgba(255,255,255,0.5)"/>
+          </svg>
+        </div>
+        <div class="product-info">
+          <h3>Fully Custom Tee</h3>
+          <p>Your Design · Any Color · Any Size</p>
+          <div class="product-footer">
+            <span class="price">₹299+</span>
+            <button class="btn-enquire" onclick="openEnquire('Fully Custom Tee')">Enquire</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CUSTOMIZER -->
+  <section class="customizer" id="customizer">
+    <div class="section-tag">Live Preview</div>
+    <h2 class="section-title">Design Your <span>Dream Tee</span></h2>
+    <p class="section-sub">Play with colors, text, and layout. Then enquire with us — we'll bring it to life!</p>
+
+    <div class="customizer-wrap">
+      <!-- Preview -->
+      <div class="customizer-preview">
+        <div class="preview-tshirt">
+          <svg id="customizerSvg" viewBox="0 0 300 340" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path id="tshirtBody" d="M60 30 L10 90 L60 110 L55 310 L245 310 L240 110 L290 90 L240 30 Q220 10 180 18 Q165 50 150 50 Q135 50 120 18 Q80 10 60 30Z" fill="#FFFFFF" stroke="#e0e0e0" stroke-width="2"/>
+            <!-- shadow details -->
+            <path d="M60 110 L55 310 L80 310 L82 110Z" fill="rgba(0,0,0,0.04)"/>
+            <path d="M240 110 L245 310 L220 310 L218 110Z" fill="rgba(0,0,0,0.04)"/>
+            <!-- print area border -->
+            <rect id="printArea" x="95" y="115" width="110" height="130" rx="4" fill="none" stroke="#ccc" stroke-width="1" stroke-dasharray="5,4"/>
+            <!-- user text line 1 -->
+            <text id="custLine1" x="150" y="165" text-anchor="middle" font-family="Syne" font-size="20" font-weight="800" fill="#FF3D4A">YOUR TEXT</text>
+            <!-- user text line 2 -->
+            <text id="custLine2" x="150" y="195" text-anchor="middle" font-family="Syne" font-size="14" font-weight="400" fill="#FF3D4A">Subtitle here</text>
+          </svg>
+        </div>
+        <p class="preview-note">* Preview is indicative. Actual print may vary slightly.</p>
+      </div>
+
+      <!-- Controls -->
+      <div class="customizer-controls">
+        <div class="ctrl-group">
+          <label>T-Shirt Color</label>
+          <div class="color-swatches" id="tshirtColorSwatches">
+            <button class="swatch active" data-color="#FFFFFF" data-stroke="#e0e0e0" style="background:#FFFFFF;border:2px solid #ccc" title="White"></button>
+            <button class="swatch" data-color="#1a1a2e" data-stroke="#333" style="background:#1a1a2e" title="Navy"></button>
+            <button class="swatch" data-color="#FF3D4A" data-stroke="#cc2233" style="background:#FF3D4A" title="Red"></button>
+            <button class="swatch" data-color="#2d6a4f" data-stroke="#1b4332" style="background:#2d6a4f" title="Green"></button>
+            <button class="swatch" data-color="#3a86ff" data-stroke="#2667cc" style="background:#3a86ff" title="Blue"></button>
+            <button class="swatch" data-color="#f0c040" data-stroke="#c9a227" style="background:#f0c040" title="Yellow"></button>
+            <button class="swatch" data-color="#0d0d0d" data-stroke="#222" style="background:#0d0d0d" title="Black"></button>
+            <button class="swatch" data-color="#f8f3e6" data-stroke="#d4c89a" style="background:#f8f3e6;border:2px solid #d4c89a" title="Cream"></button>
+          </div>
+        </div>
+
+        <div class="ctrl-group">
+          <label>Main Text <span class="char-count" id="charCount1">0/20</span></label>
+          <input type="text" id="textLine1" maxlength="20" placeholder="e.g. STREET KING" class="ctrl-input"/>
+        </div>
+
+        <div class="ctrl-group">
+          <label>Sub Text <span class="char-count" id="charCount2">0/28</span></label>
+          <input type="text" id="textLine2" maxlength="28" placeholder="e.g. Mumbai, India" class="ctrl-input"/>
+        </div>
+
+        <div class="ctrl-group">
+          <label>Text Color</label>
+          <div class="color-swatches" id="textColorSwatches">
+            <button class="swatch active" data-tcolor="#FF3D4A" style="background:#FF3D4A" title="Red"></button>
+            <button class="swatch" data-tcolor="#FFFFFF" style="background:#FFFFFF;border:2px solid #ccc" title="White"></button>
+            <button class="swatch" data-tcolor="#1a1a2e" style="background:#1a1a2e" title="Dark"></button>
+            <button class="swatch" data-tcolor="#f0c040" style="background:#f0c040" title="Gold"></button>
+            <button class="swatch" data-tcolor="#0d0d0d" style="background:#0d0d0d" title="Black"></button>
+            <button class="swatch" data-tcolor="#2d6a4f" style="background:#2d6a4f" title="Green"></button>
+          </div>
+        </div>
+
+        <div class="ctrl-group">
+          <label>Font Style</label>
+          <div class="font-options" id="fontOptions">
+            <button class="font-opt active" data-font="Syne" style="font-family:Syne">Bold</button>
+            <button class="font-opt" data-font="'DM Sans'" style="font-family:'DM Sans'">Clean</button>
+            <button class="font-opt" data-font="Georgia" style="font-family:Georgia">Classic</button>
+            <button class="font-opt" data-font="Courier New" style="font-family:'Courier New'">Mono</button>
+          </div>
+        </div>
+
+        <div class="ctrl-group">
+          <label>Size</label>
+          <div class="size-options" id="sizeOptions">
+            <button class="size-opt" data-size="S">S</button>
+            <button class="size-opt active" data-size="M">M</button>
+            <button class="size-opt" data-size="L">L</button>
+            <button class="size-opt" data-size="XL">XL</button>
+            <button class="size-opt" data-size="XXL">XXL</button>
+          </div>
+        </div>
+
+        <div class="ctrl-group">
+          <label>Quantity: <strong id="qtyDisplay">1</strong></label>
+          <div class="qty-control">
+            <button class="qty-btn" id="qtyMinus">−</button>
+            <input type="range" id="qtySlider" min="1" max="200" value="1" class="qty-slider"/>
+            <button class="qty-btn" id="qtyPlus">+</button>
+          </div>
+          <p class="qty-note" id="qtyNote">Min. 1 piece · Bulk discount on 25+ orders</p>
+        </div>
+
+        <button class="btn-primary full-width" onclick="openEnquireFromCustomizer()">📩 Send Enquiry Now</button>
+        <button class="btn-ghost full-width mt8" onclick="resetCustomizer()">↺ Reset Design</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="how" id="how">
+    <div class="section-tag">Simple Process</div>
+    <h2 class="section-title">How It <span>Works</span></h2>
+    <div class="how-steps">
+      <div class="how-step" data-aos>
+        <div class="step-icon">🎨</div>
+        <div class="step-num">01</div>
+        <h3>Design It</h3>
+        <p>Use our live designer tool to pick colors, add text, and choose your style. 100% free.</p>
+      </div>
+      <div class="how-arrow">→</div>
+      <div class="how-step" data-aos>
+        <div class="step-icon">📩</div>
+        <div class="step-num">02</div>
+        <h3>Enquire</h3>
+        <p>Submit your design details. Our team will reach out within 2 hours with pricing & confirmation.</p>
+      </div>
+      <div class="how-arrow">→</div>
+      <div class="how-step" data-aos>
+        <div class="step-icon">✅</div>
+        <div class="step-num">03</div>
+        <h3>Approve & Pay</h3>
+        <p>Review the digital proof, make any changes, and pay securely via UPI, card, or bank transfer.</p>
+      </div>
+      <div class="how-arrow">→</div>
+      <div class="how-step" data-aos>
+        <div class="step-icon">🚚</div>
+        <div class="step-num">04</div>
+        <h3>Delivered!</h3>
+        <p>We print, pack, and dispatch within 2–3 working days. Pan India delivery in 3–5 days.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY US -->
+  <section class="whyus">
+    <div class="whyus-inner">
+      <div class="section-tag light">Why CustomWear</div>
+      <h2 class="section-title light">Built for <span>Indian Creators</span></h2>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">🧵</div>
+          <h3>Premium Fabric</h3>
+          <p>100% combed cotton. 180–240 GSM. Doesn't shrink, doesn't fade, doesn't disappoint.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🖨️</div>
+          <h3>Pro-Grade Printing</h3>
+          <p>DTF, Screen Print, and Embroidery options. Colors that pop wash after wash.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">💰</div>
+          <h3>India-Friendly Pricing</h3>
+          <p>Starting ₹299. GST invoice provided. Bulk discounts available from 25 pieces.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">⚡</div>
+          <h3>Fast Turnaround</h3>
+          <p>Express delivery available. Rush orders dispatched within 24 hours.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🎓</div>
+          <h3>College & Corporate</h3>
+          <p>Batch orders for fests, events, team uniforms, and brand merchandising.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🤝</div>
+          <h3>Dedicated Support</h3>
+          <p>WhatsApp, call, or email. A real human answers — not a bot.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials" id="testimonials">
+    <div class="section-tag">Customer Stories</div>
+    <h2 class="section-title">What People <span>Say</span></h2>
+    <div class="testimonials-slider" id="testimonialsSlider">
+
+      <div class="testimonial-card active">
+        <div class="testi-stars">★★★★★</div>
+        <p>"Ordered 50 T-shirts for our college tech fest. Quality was incredible and they delivered 2 days early. Will definitely order again!"</p>
+        <div class="testi-author">
+          <div class="testi-avatar">RA</div>
+          <div>
+            <strong>Rahul Agarwal</strong>
+            <span>TechFest Organizer, IIT Kanpur</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card">
+        <div class="testi-stars">★★★★★</div>
+        <p>"Sabse acha custom tshirt service! Prices are affordable aur quality bhi premium hai. Mere puri family ne order kiya."</p>
+        <div class="testi-author">
+          <div class="testi-avatar" style="background:#2d6a4f">PK</div>
+          <div>
+            <strong>Priya Kumari</strong>
+            <span>Instagram Creator, Lucknow</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card">
+        <div class="testi-stars">★★★★★</div>
+        <p>"We got corporate gifts printed for 200 employees. CustomWear handled everything smoothly — design, bulk, delivery. Highly recommend!"</p>
+        <div class="testi-author">
+          <div class="testi-avatar" style="background:#3a86ff">SK</div>
+          <div>
+            <strong>Suresh Kapoor</strong>
+            <span>HR Manager, Noida</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card">
+        <div class="testi-stars">★★★★☆</div>
+        <p>"The online designer tool is so easy to use! I designed my own tshirt in 5 minutes and it looked exactly like the preview. Love it!"</p>
+        <div class="testi-author">
+          <div class="testi-avatar" style="background:#f0c040; color:#333">AN</div>
+          <div>
+            <strong>Anjali Nair</strong>
+            <span>Student, Bangalore</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+    <div class="testi-controls">
+      <button class="testi-btn" id="testiPrev">←</button>
+      <div class="testi-dots" id="testiDots"></div>
+      <button class="testi-btn" id="testiNext">→</button>
+    </div>
+  </section>
+
+  <!-- CONTACT / ENQUIRY -->
+  <section class="contact" id="contact">
+    <div class="contact-inner">
+      <div class="contact-info">
+        <div class="section-tag">Get In Touch</div>
+        <h2 class="section-title light">Let's Make<br/><span>Something Cool</span></h2>
+        <p>Whether it's 1 tee or 1000, we're here to help. Reach out via WhatsApp, call, or fill the form.</p>
+        <div class="contact-details">
+          <a href="tel:+919005211336" class="contact-item">
+            <span class="ci-icon">📞</span>
+            <div><strong>Call / WhatsApp</strong><span>+91 90052 11336</span></div>
+          </a>
+          <a href="mailto:abc957184@gmail.com" class="contact-item">
+            <span class="ci-icon">✉️</span>
+            <div><strong>Email Us</strong><span>abc957184@gmail.com</span></div>
+          </a>
+          <div class="contact-item">
+            <span class="ci-icon">📍</span>
+            <div><strong>Location</strong><span>Kanpur, Uttar Pradesh, India</span></div>
+          </div>
+          <div class="contact-item">
+            <span class="ci-icon">🕐</span>
+            <div><strong>Working Hours</strong><span>Mon–Sat, 9AM to 8PM</span></div>
+          </div>
+        </div>
+        <a href="https://wa.me/919005211336?text=Hi! I want to enquire about custom T-shirts." target="_blank" class="btn-whatsapp">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+          Chat on WhatsApp
+        </a>
+      </div>
+
+      <div class="contact-form-wrap">
+        <form class="contact-form" id="contactForm" onsubmit="submitEnquiry(event)">
+          <h3>Send an Enquiry</h3>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Your Name *</label>
+              <input type="text" id="formName" placeholder="Rahul Sharma" required />
+            </div>
+            <div class="form-group">
+              <label>Phone / WhatsApp *</label>
+              <input type="tel" id="formPhone" placeholder="+91 98765 43210" required pattern="[0-9+\s\-]{10,15}"/>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" id="formEmail" placeholder="rahul@example.com"/>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Product / Design</label>
+              <input type="text" id="formProduct" placeholder="Custom tee, Street Culture, etc."/>
+            </div>
+            <div class="form-group">
+              <label>Quantity</label>
+              <input type="number" id="formQty" placeholder="e.g. 50" min="1"/>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Your Message *</label>
+            <textarea id="formMessage" rows="4" placeholder="Tell us about your design idea, event, deadline, or any specific requirements..." required></textarea>
+          </div>
+          <div class="form-group">
+            <label>How did you find us?</label>
+            <select id="formSource">
+              <option value="">Select...</option>
+              <option>Google Search</option>
+              <option>Instagram</option>
+              <option>Friend / Word of Mouth</option>
+              <option>College / Office</option>
+              <option>WhatsApp</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <button type="submit" class="btn-primary full-width">📩 Submit Enquiry</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="nav-logo" href="#">Custom<span>Wear</span></a>
+        <p>Premium custom T-shirts crafted in India. Your design, our craft.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Instagram">📸</a>
+          <a href="#" aria-label="Facebook">📘</a>
+          <a href="#" aria-label="YouTube">▶️</a>
+          <a href="https://wa.me/919005211336" aria-label="WhatsApp">💬</a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#products">Products</a></li>
+          <li><a href="#customizer">Design Tool</a></li>
+          <li><a href="#how">How It Works</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#">Bulk Orders</a></li>
+          <li><a href="#">Corporate Gifting</a></li>
+          <li><a href="#">College Merchandise</a></li>
+          <li><a href="#">Event T-Shirts</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Policies</h4>
+        <ul>
+          <li><a href="#">Shipping Policy</a></li>
+          <li><a href="#">Return Policy</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 CustomWear India. All rights reserved. | GST Registered Business | Made with ❤️ in India 🇮🇳</p>
+      <div class="payment-badges">
+        <span>UPI</span><span>Visa</span><span>Mastercard</span><span>Net Banking</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ENQUIRY MODAL -->
+  <div class="modal-overlay" id="enquiryModal">
+    <div class="modal-box">
+      <button class="modal-close" onclick="closeModal()">✕</button>
+      <h3>Quick Enquiry</h3>
+      <p id="modalProductName">Product: Custom Tee</p>
+      <div class="form-group">
+        <label>Your Name *</label>
+        <input type="text" id="modalName" placeholder="Your full name"/>
+      </div>
+      <div class="form-group">
+        <label>WhatsApp Number *</label>
+        <input type="tel" id="modalPhone" placeholder="+91 XXXXX XXXXX"/>
+      </div>
+      <div class="form-group">
+        <label>Any specific requirement?</label>
+        <textarea id="modalMsg" rows="3" placeholder="Size, quantity, design idea..."></textarea>
+      </div>
+      <button class="btn-primary full-width" onclick="submitModal()">Send via WhatsApp 💬</button>
+    </div>
+  </div>
+
+  <!-- SUCCESS TOAST -->
+  <div class="toast" id="toast">✅ Enquiry sent! We'll reach out soon.</div>
+
+  <!-- SCROLL TO TOP -->
+  <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
